@@ -1,0 +1,49 @@
+---
+title: Nurse Cognitive Rehearsal App - User Journey
+---
+
+graph TD
+    A[🚨 Workplace Incident Occurs] --> B{In the moment?}
+
+    B -->|Yes| C[📱 Open App via Widget]
+    B -->|Later| D[📱 Open App from Home]
+
+    C --> E[🎯 One-Tap Access<br/>Goal: <2 seconds]
+    D --> E
+
+    E --> F[❓ What just happened?<br/>Emotion-driven selection]
+
+    F --> G[💬 Script Delivery<br/>Multi-tone options]
+
+    G --> H{Practice needed?}
+    H -->|Yes| I[🎭 Cognitive Rehearsal<br/>Practice saying it]
+    H -->|No| J[📝 Quick Confidence Log<br/>Goal: <5 seconds]
+
+    I --> J
+
+    J --> K{Share with leader?}
+    K -->|Yes| L[✅ Opt-in Data Sharing]
+    K -->|No| M[🔒 Private Mode]
+
+    L --> N[✨ Session Complete]
+    M --> N
+
+    N --> O{Weekly coaching?}
+    O -->|Yes| P[👩‍⚕️ Leader Dashboard View]
+    O -->|No| Q[📈 Personal Growth Tracking]
+
+    P --> R[🗣️ Weekly Coaching Session<br/>Leader-guided discussion]
+    R --> S[🔄 Improved Unit Culture]
+
+    Q --> T[📊 Individual Progress]
+    T --> S
+
+    classDef stress fill:#ffebee,stroke:#d32f2f,stroke-width:2px
+    classDef app fill:#e3f2fd,stroke:#1976d2,stroke-width:2px
+    classDef coaching fill:#e8f5e8,stroke:#388e3c,stroke-width:2px
+    classDef outcome fill:#fff3e0,stroke:#f57c00,stroke-width:2px
+
+    class A stress
+    class C,D,E,F,G,I,J,K,L,M,N app
+    class P,R coaching
+    class S,T,Q outcome

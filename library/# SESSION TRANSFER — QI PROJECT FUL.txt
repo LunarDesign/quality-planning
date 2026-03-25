@@ -1,0 +1,455 @@
+# SESSION TRANSFER — QI PROJECT FULL CONTINUITY DOCUMENT
+**Date of last session:** March 24, 2026
+**Project:** Breaking the Chain of Silence: Implementing a Psychological Safety and Anonymous Reporting Protocol to Reduce Preventable Patient Harm
+**Student:** Nursing student (name withheld); referred to as Mowzee in memory system
+
+---
+
+## PART 1 — PROJECT IDENTITY
+
+**Working Title:**
+*Breaking the Chain of Silence: Implementing a Psychological Safety and Anonymous Reporting Protocol to Reduce Preventable Patient Harm*
+
+**Core Argument:**
+Toxic workplace culture and fear of retaliation suppress near-miss reporting in acute care nursing. Unreported events → uncorrected systems → preventable patient harm. This is a behavioral and cultural failure, not a documentation failure. The chain of silence is the mechanism. Breaking it is the intervention.
+
+**Assignment Structure:**
+- **Part 1:** QI Planning Sheet (instructor approval required before proceeding — status: PENDING as of last session)
+- **Part 2:** Tri-fold physical poster board for Professional Day (not yet started)
+
+**Assignment Requirements:**
+Six required sections: (1) Problem/situation description, (2) 3–5 peer-reviewed articles last 5 years, (3) QI model from textbook, (4) Implementation plan with resistance minimization, (5) Communication flow through organization, (6) Global/international comparison. Format: APA 7th edition, tables/figures expected.
+
+---
+
+## PART 2 — COMPLETED DELIVERABLES (ALL FILES CONFIRMED IN OUTPUTS AS OF PRIOR SESSION)
+
+### File 1: `QI_Planning_Sheet_V1_Comprehensive.docx`
+**Status:** Original version — superseded but preserved
+**Theme:** Navy blue
+**Evidence standard:** Comprehensive (peer-reviewed + WHO, NHS, AHA, AHRQ, gray literature)
+**Note:** First draft. Do not edit. Baseline only.
+
+---
+
+### File 2: `QI_Planning_Sheet_V2_PeerReviewed.docx`
+**Status:** Original version — superseded but preserved
+**Theme:** Forest green
+**Evidence standard:** Peer-reviewed sources ONLY
+**Note:** First draft of V2. Do not edit.
+
+---
+
+### File 3: `QI_V1_Updated_Comprehensive.docx`
+**Status:** Intermediate update — superseded by V1 Final
+**Note:** Contains Piri et al., Madolo & Hloba, He et al. — but NOT Pozzobon et al. Preserved for reference only.
+
+---
+
+### File 4: `QI_V1_Final_Comprehensive.docx` ← **CURRENT MASTER V1**
+**Status:** ✅ Most current and complete Version 1
+**Theme:** Navy blue
+**Evidence standard:** Comprehensive
+**Script stored at:** `/home/claude/qi_v1_updated.js` (291 lines — rebuild command: `node qi_v1_updated.js`)
+
+---
+
+### File 5: `QI_V2_Updated_PeerReviewed.docx` ← **CURRENT MASTER V2**
+**Status:** ✅ Most current and complete Version 2
+**Theme:** Forest green
+**Evidence standard:** Peer-reviewed ONLY
+**Script stored at:** `/home/claude/qi_v2_updated.js` (rebuild command: `node qi_v2_updated.js`)
+
+---
+
+### File 6: `QI_Implementation_Plan.docx`
+**Status:** ✅ Standalone supplementary document
+**Script stored at:** `/home/claude/qi_plan.js` (rebuild command: `node qi_plan.js`)
+
+---
+
+## PART 3 — INTERVENTION DESIGN (LOCKED — DO NOT CHANGE)
+
+**QI Model:** PDSA Cycle (Plan-Do-Study-Act)
+**Source:** Taylor, Lynn & Bartlett (2022), Ch. 19, p. 506
+**Supporting Framework:** HRO Five Principles — Weick & Sutcliffe (2015), validated by Pozzobon et al. (2023)
+
+**Three-Component Intervention:**
+
+**Component 1 — Just Culture & Authentic Leadership Education (Weeks 1–2)**
+- 60-minute mandatory in-service for all staff: Piri et al. (2025) coping taxonomy as teaching framework
+- 90-minute leadership workshop for charge nurses and manager: authentic leadership (He et al., 2024), Just Culture principles, upward bullying dynamics
+- Evidence benchmark: communication training reduced verbal abuse 90%→76% (Piri et al., 2025)
+- NEW META-ANALYTIC SUPPORT: Cognitive rehearsal programs produce large effect size d = -0.40 (Jeong et al., 2024); dose-response confirmed (β₁ = 0.0254 per additional hour)
+
+**Component 2 — Anonymous Unit Safety Reporting System (Week 3)**
+- Physical anonymous drop box + QR-code digital form at unit level
+- Written non-punitive guarantee signed by nurse manager and CNO
+- Monthly "What We Heard / What We Changed" break room feedback board
+- Evidence: Alton (2024) — mobile reporting tool produced statistically significant increase in event reporting at 528-bed academic medical center
+
+**Component 3 — Safety Champion + Mentorship Program (Week 4)**
+- One volunteer nurse per shift as Safety Champion: non-management conduit, no reporting obligation to charge nurses
+- Champion criteria: 2+ years experience, peer-trusted, not in formal management role
+- Mentor assignment for every newly qualified nurse on the unit
+- NEW SUPPORT: Ribeiro & Sani (2024) confirmed nurses organically seek trusted peers as primary coping strategy — Safety Champion formalizes existing behavior
+- NEW SUPPORT: Anusiewicz et al. (2021) confirmed bullied US nurses selectively sought trustworthy peers rather than formal channels
+
+**Communication Flow (Four-Tier — Validated by Pozzobon et al., 2023):**
+Staff nurses → Safety Champion (anonymous) → Nurse Manager (de-identified aggregate) → CNO/Quality Committee → All-staff feedback board
+
+---
+
+## PART 4 — COMPLETE EVIDENCE LIBRARY WITH GRADES AND STATUS
+
+### ✅ PREVIOUSLY INTEGRATED SOURCES (IN CURRENT MASTER DOCUMENTS)
+
+---
+
+### ARTICLE 1 — Piri, Jalali & Khatony (2025)
+**Citation:** Piri, S., Jalali, R., & Khatony, A. (2025). Strategies employed by Iranian nurses for managing workplace bullying: A qualitative descriptive study. *BMJ Open, 15*, e094833. https://doi.org/10.1136/bmjopen-2024-094833
+**Grade:** ★★★★★ Primary anchor source
+**Integration status:** ✅ V1 Final + V2 Updated + Implementation Plan
+**Key data used:**
+- 75.5% of Iranian nurses experienced bullying during career
+- 81% across 79 international studies (systematic review cited within)
+- 65.3% of bullies hold senior management positions
+- Communication training reduced verbal abuse 90% → 76%
+- Power imbalances prevent reporting even where policies exist
+- Fear of job loss named explicitly as barrier
+- Five-category coping taxonomy: seeking support, individual empowerment, avoidance, confrontation, no reaction
+- Solutions recommended: confidential reporting, psychological counseling, peer support, empowerment training
+
+---
+
+### ARTICLE 2 — Madolo & Hloba (2023)
+**Citation:** Madolo, A. N., & Hloba, S. P. (2023). Bullying, shortage of staff and resources in workplace: Qualitative experience of newly qualified nurses. *Curationis, 46*(1), a2407. https://doi.org/10.4102/curationis.v46i1.2407
+**Grade:** ★★★☆☆
+**Integration status:** ✅ V1 Final + V2 Updated + Implementation Plan
+**Key data used:**
+- COVID-19 unit abandonment: experienced staff refused; newly qualified nurses assigned instead
+- Oxygen shortage narrative — direct patient harm evidence
+- Silencing mechanism: "You're cheeky" culture
+- YouTube for clinical guidance — supervisory structure not safe to approach
+- Mentor/coach assignment as primary recommendation
+- Completes Sub-Saharan Africa global comparison
+
+---
+
+### ARTICLE 3 — He et al. (2024)
+**Citation:** He, J., Wang, Y., Wang, Y., Guo, X., Li, X., Jin, H., & Xiong, L. (2024). Upward bullying as experienced by Chinese nurse managers: A qualitative study. *Journal of Nursing Management, 2024*, Article 2912016. https://doi.org/10.1155/2024/2912016
+**Grade:** ★★★★☆
+**Integration status:** ✅ V1 Final + V2 Updated + Implementation Plan
+**Key data used:**
+- 53.3% of Chinese nurses experienced workplace bullying
+- 45% of US nurse educators reported bullying in past 6 months
+- 75% unfamiliar with "upward bullying" — awareness gap
+- Upward bullying → information disconnect → reactive management → patient safety jeopardized
+- Authentic leadership style → significantly less bullying
+- Zero-tolerance laws fail without addressing root causes
+- Excessive workload = primary external trigger; Conflict of interest = primary internal trigger
+- Completes China global comparison
+
+---
+
+### ARTICLE 4 — Pozzobon et al. (2023)
+**Citation:** Pozzobon, L. D., Lam, J., Chimonides, E., Perkins-Meingast, B., & Luk, W. (2023). Adopting high reliability organization principles to lead a large scale clinical transformation. *Healthcare Management Forum, 36*(4), 241–245. https://doi.org/10.1177/08404704231162785
+**Grade:** ★★★★☆
+**Integration status:** ✅ V1 Final ONLY
+**Key data used:**
+- 23 documented HRO activities (12 preparatory, 11 go-live)
+- Daily safety huddles since 2017 as primary escalation mechanism
+- Time-limited task force resolved heparin nomogram safety concerns within 13 days
+- Four-tier communication flow matched exactly to project's intervention structure
+- Walk-arounds = only reliable method when formal dashboards failed
+- WHO identifies HRO as Strategic Objective 2 of GPSAP 2021–2030
+- Completes Canada global comparison
+- Validates Weick & Sutcliffe (2015) HRO framework in real-world health system
+
+---
+
+### ARTICLE 5 — Lean Six Sigma CE Test (JNCQ, ~2020)
+**Full citation:** UNKNOWN — full article not uploaded; only CE test questions page provided
+**Journal:** Journal of Nursing Care Quality (Lippincott)
+**Grade:** ★★☆☆☆ Currently unusable as citation
+**Integration status:** ⛔ NOT INTEGRATED — full article required
+**What is known from CE test only:**
+- DMAIC model, 6 A's EBP Model, T3 Program (Touch, Talk, Teach)
+- Swim lane mapping for workflow visualization
+- Pre-intervention: 22 HAPI in previous 2 quarters
+- Post-intervention HAPI rate and cost avoidance figure: UNKNOWN (pending full article)
+**Action needed:** Search JNCQ for full article; confirm authors, outcomes, cost avoidance figure before integrating
+
+---
+
+### PREVIOUSLY INTEGRATED SOURCES (LOCKED — CONFIRMED IN PRIOR SESSIONS)
+
+| Source | Version | Section Used |
+|---|---|---|
+| Kinnunen et al. (PLOS One, 2025) — systematic review, 8 databases, 5/9 studies showed psych safety → patient safety link | V1 + V2 | Background, Assessment |
+| McKay et al. (SAGE J Psychiatric & MH Nursing, 2025) — 23-study narrative synthesis, Just Culture → improved reporting | V1 + V2 | Background, Assessment |
+| Lee & Dahinten (Journal of Nursing Scholarship, 2021) — n=867 US nurses, psychological safety mediates inclusive leadership → nurse voice | V2 only | Background, Strategy |
+| Kim & Park (Healthcare MDPI, 2021) — n=189 Korean nurses, just culture + empowerment predict patient safety | V2 only | Background |
+| Yang & Liu (Journal of Research in Nursing, 2021) — n=920 Chinese nurses, perceived severity moderates near-miss reporting | V2 only | Problem |
+| Mahmoud et al. (BMC Nursing, 2025) — Egyptian nurse interns, Just Culture intervention, Cohen's d = 1.65 trust improvement | V2 only | Strategy, Assessment |
+| Wawersik et al. (Journal of Healthcare Leadership, 2023) — 28-article systematic review, fear and leadership = dominant barriers | V2 only | Background |
+| Alton (Patient Safety Journal, 2024) — 528-bed academic medical center, mobile RL6 tool increased reporting | V1 + V2 | Strategy, Assessment |
+| WHO GPSAP 2021–2030 | V1 only | Background, Global |
+| NHS England FTSU Annual Report 2023–2024 | V1 only | Global |
+| AHA Circulation (2024) science advisory | V1 only | Background |
+| Japan JQ no-blame reporting model | V1 only | Global |
+| Australia NSQHS Standards | V1 only | Global |
+| Weick & Sutcliffe (2015) HRO framework | V1 only | QI Model |
+| Taylor, Lynn & Bartlett (2022) textbook — PDSA source | V1 + V2 | QI Model |
+
+---
+
+## PART 5 — NEW ARTICLES ANALYZED THIS SESSION (NOT YET INTEGRATED)
+
+These five articles were fully analyzed this session. None have been integrated into any document yet. They are ready for integration pending Mowzee's confirmation of version scope and sequencing.
+
+---
+
+### NEW ARTICLE A — Anusiewicz et al. (2021)
+**Citation:** Anusiewicz, C. V., Ivankova, N. V., Swiger, P. A., Gillespie, G. L., Li, P., & Patrician, P. A. (2021). How does workplace bullying influence nurses' abilities to provide patient care? A nurse perspective. *Journal of Clinical Nursing*. https://doi.org/10.1111/JOCN.15443
+**Journal:** Journal of Clinical Nursing (Wiley) — peer-reviewed. Qualifies for V2.
+**Date note:** Accepted/published ~2021 — sits at 5-year boundary. Flag to instructor if questioned.
+**Design:** Qualitative descriptive, n=15 inpatient staff nurses, one large academic medical center, southern US, inductive thematic analysis, NVivo 12. COREQ-reported.
+**Grade:** ★★★★☆
+**Recommended version scope:** V1 + V2
+
+**Key data for integration:**
+- Chain of silence documented explicitly: nurses told by preceptors not to report bullying because bully was a "favorite" — management would do nothing; "just suck it up and take it"
+- Over half of nurses identified the bully as a nurse in a formal leadership role
+- Nurses became "timid to ask for help" — one described doing a rushed assessment and acknowledged she would "probably miss something" because she was going too fast
+- 66.7% of nurses intended to leave within 6–12 months
+- Nine of 15 nurses had worked less than one year when bullying occurred
+- Nurses selectively sought trustworthy peers (not formal channels) for help — directly supports Safety Champion design
+- Favoritism as structural enabler: bullies were protected by management, enabling a culture of acceptance
+- Some nurses perceived WPB influenced patient care through distraction, decreased willingness to ask questions, or direct quality/safety compromise
+- Others (contrasting finding): placed patient well-being above their own and did not perceive impact on care
+
+**Planned integration points:**
+- Section 2 (Background/Problem): US qualitative evidence that silence is a rational response to structurally broken reporting environment
+- Resistance Mitigation — Senior Staff / Nurse Managers: favoritism and power-abuse explain management-adjacent resistance
+- Component 3 rationale (Safety Champion): nurses organically sought trusted peers, not formal leaders
+- Global comparison row — United States (currently no US-specific peer-reviewed source in global comparison table)
+
+---
+
+### NEW ARTICLE B — Jeong, Jung & Baek (2024)
+**Citation:** Jeong, Y., Jung, H. S., & Baek, E. M. (2024). Effectiveness of cognitive rehearsal programs for the prevention of workplace bullying among hospital nurses: A systematic review and meta-analysis. *BMC Public Health, 24*, 1568. https://doi.org/10.1186/s12889-024-18969-x
+**Journal:** BMC Public Health (Springer/Nature, open access) — peer-reviewed. Qualifies for V2.
+**Date:** Published June 2024.
+**Design:** Systematic review and meta-analysis, 9 studies (5 in meta-analysis), PRISMA-compliant, 8 databases, random-effects model.
+**Grade:** ★★★★★
+**Recommended version scope:** V1 + V2
+
+**Key data for integration:**
+- Overall effect size: d = -0.40 (95% CI: -0.604 to -0.196; p=.0001), random-effects model — large effect, statistically significant
+- Low heterogeneity: I² = 18.9%
+- Dose-response confirmed: each additional hour of CRP predicts increase of 0.0254 in Hedges' g (β₁ = 0.0254, p = 0.05, R² = 0.501)
+- Program formats documented: 1-hour to 20-hour programs; core elements include scripted response phrases, role-play, scenario-based rehearsal, non-violent communication
+- Law vs. intervention gap: anti-bullying laws exist in Korea, Netherlands, Sweden, France, Belgium, Finland, Canada, Australia, Japan, UK — but bullying cases continue increasing annually; post-occurrence laws insufficient, preventive interventions necessary
+- South Korea context: 2018 nurse suicide sparked national reform; despite Workplace Anti-Bullying Law, bullying remains institutionalized
+
+**Planned integration points:**
+- Component 1 justification: meta-analytic effect size behind 60-minute in-service format; dose-response finding supports noting follow-up sessions could deepen impact
+- Resistance Mitigation — Administration: "laws fail" finding pairs with He et al.'s "zero-tolerance campaigns fail without structural investment"
+- Global comparison — South Korea: new entry documenting Korea's legislative reform failure
+- Section 2 (Background/Problem): meta-analytic evidence that structural interventions outperform legal/policy approaches alone
+
+---
+
+### NEW ARTICLE C — Galanis, Moisoglou, Katsiroumpa & Mastrogianni (2024)
+**Citation:** Galanis, P., Moisoglou, I., Katsiroumpa, A., & Mastrogianni, M. (2024). Association between workplace bullying, job stress, and professional quality of life in nurses: A systematic review and meta-analysis. *Healthcare, 12*, 623. https://doi.org/10.3390/healthcare12060623
+**Journal:** Healthcare (MDPI, open access) — peer-reviewed. Qualifies for V2.
+**Date:** Published March 2024. PROSPERO registered (CRD42024495948).
+**Design:** Systematic review and meta-analysis, 9 studies, n=3,730 nurses, PRISMA-compliant, 5 databases.
+**Grade:** ★★★★☆
+**Recommended version scope:** V1 + V2
+
+**Key data for integration:**
+
+| Outcome | Pooled r | 95% CI | Interpretation |
+|---|---|---|---|
+| WPB → Job stress | 0.34 | 0.29–0.39 | Moderate positive |
+| WPB → Job burnout | 0.43 | 0.32–0.53 | Moderate positive |
+| WPB → Secondary traumatic stress | 0.36 | 0.11–0.57 | Moderate positive |
+| WPB → Compassion satisfaction | −0.28 | −0.41–−0.15 | Small negative |
+
+- Female-amplified effect: burnout and STS correlations stronger in studies with higher % female nurses
+- Compassion satisfaction as protective variable: lower WPB → higher compassion satisfaction → better performance and organizational commitment
+- National-level stress costs: USD 221 million to USD 187 billion in high-income countries; 70–90% of total tied to productivity loss
+- Majority of studies from Korea (n=4) and China (n=3)
+
+**Planned integration points:**
+- Section 2 (Background/Problem): quantitative mechanism — WPB → stress/burnout → degraded performance → patient harm, expressed as pooled coefficients
+- Outcome Target 3 rationale: reducing bullying increases compassion satisfaction, which independently predicts better patient outcomes
+- Resistance Mitigation — Administration: national-level cost data strengthens ROI argument
+- Global comparison — Korea/China: supplementary data for existing entries
+
+---
+
+### NEW ARTICLE D — Tawfik, El-Ashry, Atalla & Mahgoub (2025)
+**Citation:** Tawfik, A. F., El-Ashry, A. M., Atalla, A. D. G., & Mahgoub, S. A. E. (2025). Toxic leadership and quality of work life: The moderating role of nurses' agility. *BMC Nursing, 24*, 1172. https://doi.org/10.1186/s12912-025-03776-5
+**Journal:** BMC Nursing (Springer/Nature, open access) — peer-reviewed. Qualifies for V2.
+**Date:** Published September 2025.
+**Design:** Cross-sectional correlational, n=265 nurses, three hospitals, Beni-Suef governorate, Egypt. Pearson correlation, multiple regression, Hayes' PROCESS macro moderation analysis.
+**Grade:** ★★★☆☆ Partial fit — integrate selectively
+**Recommended version scope:** V1 primary; V2 optional
+
+**Key data for integration:**
+- Toxic leadership → QWL: r = -0.503, p<0.001; β = -0.417, p<0.001; explains 25.3% of QWL variance (more than age, gender, or experience)
+- Agility moderates the relationship (β = 0.0049, p = 0.028): high-agility nurses maintained higher QWL under toxic conditions
+- Agility paradox: agility also positively correlated with toxic leadership (r = 0.159) — some nurses develop adaptability as survival strategy; authors flag as organizational red flag
+- Dual intervention argument: reduce toxic leadership AND build workforce agility simultaneously; neither alone is sufficient
+- Egypt context: corroborates rigid hierarchies, limited leadership development infrastructure
+
+**Planned integration points:**
+- Resistance Mitigation — Nurse Managers: leadership behavior explains 25.3% of QWL variance — more than demographic factors
+- Global comparison — Egypt: supplements Mahmoud et al. (2025) already in V2; adds leadership toxicity angle
+- Component 3 rationale: Safety Champions as agility-enabled conduits
+
+---
+
+### NEW ARTICLE E — Ribeiro & Sani (2024)
+**Citation:** Ribeiro, A. R. V., & Sani, A. I. (2024). Bullying against healthcare professionals and coping strategies: A scoping review. *International Journal of Environmental Research and Public Health, 21*, 459. https://doi.org/10.3390/ijerph21040459
+**Journal:** IJERPH (MDPI, open access) — peer-reviewed. Qualifies for V2.
+**Date:** Published April 2024.
+**Design:** Scoping review, PRISMA-ScR compliant, pre-registered (OSF DOI 10.17605/OSF.IO/H7TAS), 8 final articles from 276, three databases, studies from USA, Australia, Korea, Norway, China.
+**Grade:** ★★★★☆
+**Recommended version scope:** V1 + V2
+
+**Key data for integration:**
+- Most common bullying behaviors: excessive workloads, humiliation and ridicule, impossible deadlines, verbal attacks — work-related bullying most prevalent type
+- Consequences: helplessness, depression, stress, insomnia, physical discomfort, increased work errors, turnover intent
+- Over 50% of participants across three included studies reported intent to leave job, transfer units, or leave profession
+- Problem-focused coping strategies most commonly used: focusing on next task, analyzing the problem, using work as distraction
+- Nurses organically developed trusted peer networks ("a friend to work with") as primary coping strategy — aligns with Anusiewicz et al. (2021) finding
+- Coping collapse finding (Reknes et al., included): goal-oriented active coping is effective only under low exposure to bullying; under sustained bullying, it loses buffering power — explains why individual coping strategies alone cannot break the chain of silence
+- Resilience mediates WPB → professional quality of life (Peng et al., included)
+- Proposed interventions: skills training, cognitive-based problem-solving programs, education on workplace violence
+- Portugal global comparison opportunity: authors based at University Fernando Pessoa, Portugal; article cites 2011 DGS Portuguese report on violence against health professionals
+
+**Planned integration points:**
+- Section 2 (Background/Problem): coping collapse under sustained bullying explains why silence is not passive — it is the result of exhausted individual coping resources; structural solutions are necessary
+- Component 1 and 3 rationale: review explicitly recommends cognitive-based problem-solving programs (aligns with CRP literature) and trusted peer support (aligns with Safety Champion design)
+- Global comparison — Portugal: new Western European entry not currently in the table
+- Mechanism bridge: connects individual coping behavior to the need for structural intervention
+
+---
+
+## PART 6 — INTEGRATION PRIORITY RANKING (THIS SESSION'S ARTICLES)
+
+| Rank | Article | Grade | Version Scope |
+|---|---|---|---|
+| 1 | Jeong et al. (2024) — CRP meta-analysis | ★★★★★ | V1 + V2 |
+| 2 | Galanis et al. (2024) — WPB pooled correlations | ★★★★☆ | V1 + V2 |
+| 3 | Anusiewicz et al. (2021) — US qualitative | ★★★★☆ | V1 + V2 |
+| 4 | Ribeiro & Sani (2024) — coping scoping review | ★★★★☆ | V1 + V2 |
+| 5 | Tawfik et al. (2025) — toxic leadership QWL | ★★★☆☆ | V1 primary |
+
+---
+
+## PART 7 — OUTCOME TARGETS (LOCKED)
+
+| Target | Metric | Benchmark Source | Timeframe |
+|---|---|---|---|
+| 1 | 25–40% increase in near-miss/safety event reports | Alton (2024) | 90 days |
+| 2 | Significant improvement in HSOPSC "Nonpunitive Response to Error" domain | AHRQ pre/post | 90 days |
+| 3 | Reduction in verbal incivility incidents | Piri et al. (90%→76%) | 90 days |
+| 4 | Zero repeat safety events of same category | Kinnunen et al. (2025) | 6 months |
+| 5 | Reduction in newly qualified nurse turnover | Madolo & Hloba (2023) | 12 months |
+
+---
+
+## PART 8 — RESISTANCE MITIGATION MAP (LOCKED — WITH NEW ADDITIONS PENDING)
+
+| Stakeholder | Evidence-Based Reason for Resistance | Mitigation |
+|---|---|---|
+| Nurse Managers | He et al.: upward bullying makes managers reactive and self-protective; anonymous reporting perceived as threat | Reframe: authentic leadership reduces bullying (He et al.); leadership behavior explains 25.3% of QWL variance — more than any demographic factor (Tawfik et al., pending) |
+| Senior Staff | Piri et al.: interactive avoidance preserves status quo power | Madolo & Hloba: assign as mentors — preserves status, changes behavior |
+| Newly Qualified Nurses | Piri et al.: explicit fear of job loss; Madolo & Hloba: "You're cheeky" silencing culture | Safety Champion conduit; written non-punitive guarantee |
+| Administration | He et al.: zero-tolerance campaigns fail without structural investment | Alton ROI data; national cost data USD 221M–$187B (Galanis et al., pending); Lean Six Sigma cost avoidance pending |
+| Physicians | Piri et al.: physician threw file, yelled at nurse; system responded when structure existed | Frame as patient safety issue; engage CMO in design |
+
+---
+
+## PART 9 — GLOBAL COMPARISON TABLE (CURRENT + PENDING ADDITIONS)
+
+| Country | Source | Key Finding | Status |
+|---|---|---|---|
+| United Kingdom | NHS FTSU Annual Report 2023–24 | 172,000+ cases; 36% rise; Francis Review confirmed silence = systemic harm | ✅ In V1 |
+| Iran | Piri et al. (BMJ Open, 2025) | 75.5% bullied; constructive coping fails without structural support | ✅ V1 + V2 |
+| South Africa | Madolo & Hloba (Curationis, 2023) | COVID abandonment; oxygen shortage; resource silencing = patient death | ✅ V1 + V2 |
+| China | He et al. (J Nursing Mgmt, 2024) | 53.3% bullied; upward bullying undermines manager capacity | ✅ V1 + V2 |
+| Canada | Pozzobon et al. (HMF, 2023) | HRO principles operationalized at 1,500-bed academic centre | ✅ V1 |
+| Korea | Kim & Park (Healthcare, 2021) | Just culture + empowerment predict patient safety behaviors | ✅ V2 |
+| Japan | WHO/JQ model | No-blame reporting culture; JQ accreditation standard | ✅ V1 |
+| Australia | NSQHS Standards | Psychological safety culture = accreditation requirement | ✅ V1 |
+| Egypt | Mahmoud et al. (BMC Nursing, 2025) | Just culture intervention, Cohen's d = 1.65 trust improvement | ✅ V2 |
+| **United States** | **Anusiewicz et al. (JOCN, 2021)** | **US qualitative: silence is rational response to broken reporting environment; 66.7% turnover intent; new nurses primary targets** | **⏳ PENDING** |
+| **South Korea** | **Jeong et al. (BMC Public Health, 2024)** | **2018 nurse suicide triggered national reform; despite anti-bullying law, bullying institutionalized; laws insufficient without structural intervention** | **⏳ PENDING** |
+| **Portugal** | **Ribeiro & Sani (IJERPH, 2024)** | **Coping collapse under sustained bullying; problem-focused strategies most used but erode under chronic exposure** | **⏳ PENDING** |
+| **Egypt (supplement)** | **Tawfik et al. (BMC Nursing, 2025)** | **Toxic leadership explains 25.3% of QWL variance; agility moderates but should not justify tolerating toxic environments** | **⏳ PENDING — optional** |
+
+---
+
+## PART 10 — WHAT STILL NEEDS TO BE DONE
+
+**Pending — Requires Action:**
+
+1. ⏳ **Instructor approval** of project topic (prerequisite for Part 2 poster)
+
+2. ⏳ **Integrate five new articles** into V1 Final and/or V2 Updated — NONE have been integrated yet. Integration has been fully analyzed and planned but not executed. Priority order: Jeong → Galanis → Anusiewicz → Ribeiro & Sani → Tawfik (selective). Confirm version scope before rebuilding.
+
+3. ⏳ **Obtain full text of Lean Six Sigma / HAPI article** (JNCQ) — currently only CE test uploaded; full article needed to confirm citation, authors, outcomes, and cost avoidance figures before integrating
+
+4. ⏳ **Design and build Part 2 — Tri-fold poster board** for Professional Day (not started; requires instructor approval first)
+
+**When instructor approval is received:**
+- Begin Part 2 using V1 Final as evidence base
+- Poster should visually represent: chain-of-silence mechanism, three-component intervention, communication flow diagram, global comparison data
+
+---
+
+## PART 11 — TECHNICAL NOTES FOR REBUILDING DOCUMENTS
+
+**Environment:** Linux Ubuntu 24 container, Node.js, `docx` npm package
+**All scripts confirmed working as of March 24, 2026**
+
+**Rebuild commands:**
+```bash
+cd /home/claude
+
+# Rebuild V1 Final (master comprehensive document)
+node qi_v1_updated.js
+cp QI_V1_Updated.docx /mnt/user-data/outputs/QI_V1_Final_Comprehensive.docx
+
+# Rebuild V2 (peer-reviewed only)
+node qi_v2_updated.js
+cp QI_V2_Updated.docx /mnt/user-data/outputs/QI_V2_Updated_PeerReviewed.docx
+
+# Rebuild Implementation Plan
+node qi_plan.js
+cp QI_Implementation_Plan.docx /mnt/user-data/outputs/QI_Implementation_Plan.docx
+```
+
+**File reading method:** Scripts are `.js` files. Content is primarily in tables — `doc.tables`, not `doc.paragraphs`. Always read scripts directly, not `.docx` binary files, for editing.
+
+---
+
+## PART 12 — MOWZEE'S WORKING STYLE (HONOR THESE)
+
+- **Analysis before action** — always perform effectiveness analysis before integrating any new article
+- **Version scope precision** — when told "V1 only" or "V2 only," that means ONLY that version
+- **No redundancy** — never restate what is already in the document; only additive insertions
+- **Peer-reviewed standard for V2** — V2 must contain zero non-indexed sources; no WHO reports, no NHS documents, no gray literature
+- **Concise key points preferred** — does not need fully fleshed-out write-ups; prefers targeted, precise additions
+- **APA 7th edition throughout** — all citations in all documents
+- **Integration sequencing** — confirm version scope and sequencing before rebuilding any document
+
+---
+
+*End of session transfer document. The next session can begin immediately with: "Here is my session transfer document — please confirm you have everything and tell me where we left off."*

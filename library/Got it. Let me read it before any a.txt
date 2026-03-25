@@ -1,0 +1,116 @@
+Got it. Let me read it before any analysis.## Book Analysis — Derby & Larsen (2006), *Agile Retrospectives*
+
+This is a practitioner book, not a journal article — so the analysis framework is different from the previous six.
+
+---
+
+### SOURCE IDENTITY
+
+**Full citation:**
+Derby, E., & Larsen, D. (2006). *Agile retrospectives: Making good teams great*. The Pragmatic Bookshelf.
+
+**Type:** Practitioner methodology book — 181 pages, foreword by Ken Schwaber (Scrum originator). Not peer-reviewed, not indexed in nursing databases.
+
+**Grade: ★★★☆☆ — Implementation scaffold only**
+
+**Version scope: V1 ONLY** — Zero pathway to V2. Gray literature by definition.
+
+**Citation standing:** Comparable to Weick & Sutcliffe (2015) already in V1 — both are practitioner frameworks cited for implementation methodology, not clinical evidence.
+
+---
+
+### CORE ARGUMENT OF THE BOOK
+
+Retrospectives are structured team reflection sessions that follow a five-phase cycle. They generate actionable improvement by surfacing facts, feelings, and root causes in a psychologically safe container. The book provides a step-by-step facilitation methodology with 20+ specific activities mapped to each phase.
+
+---
+
+### THE FIVE-PHASE STRUCTURE — MAPPED TO YOUR PROJECT
+
+| Phase | Book Description | Nursing Unit Application |
+|---|---|---|
+| **Set the Stage** | Working agreements, check-in, establish safety | Opening of monthly safety huddle; explicit non-punitive norms stated aloud |
+| **Gather Data** | Facts + feelings; timeline; Mad/Sad/Glad | Near-miss reports from drop box + QR form reviewed anonymously; staff emotional temperature |
+| **Generate Insights** | Five Whys, Fishbone, patterns | Root cause analysis of reported safety events |
+| **Decide What to Do** | SMART goals, dot voting, story cards | Unit-level action items assigned before next cycle |
+| **Close** | +/Delta, Appreciations | "What We Heard / What We Changed" board update; peer acknowledgment |
+
+**The critical insight:** Your Component 2 feedback board ("What We Heard / What We Changed") is the agile retrospective's Close phase already operationalized. The book provides a structured methodology for the full monthly cycle that produces that board's content.
+
+---
+
+### SPECIFIC ACTIVITIES WITH DIRECT INTEGRATION VALUE
+
+**Check-In (pp. 40–42):**
+One word or phrase from each person at the start. The book documents that "when someone doesn't speak at the beginning, they have tacit permission to remain silent for the rest of the session." This is a direct countermeasure to the silence mechanism at the unit level. Safety Champion facilitates; zero-pressure entry point for newly qualified nurses.
+
+**Working Agreements (pp. 48–49):**
+Group-generated behavioral norms for the retrospective session. First-time development takes 10–15 minutes; reusable thereafter. Directly operationalizes Just Culture principles at the team level — not as a policy handed down from administration, but as a contract the team writes itself. This is the structural difference between a posted non-punitive policy and one that the staff co-authors.
+
+**Mad, Sad, Glad (p. 61):**
+Anonymous structured emotional data collection using colored sticky notes. Three categories: what made you mad, sad, or glad this cycle. Surfaces near-miss emotions without requiring individuals to self-identify. Pairs with the anonymous drop box as the feeling-data layer above the factual-report layer.
+
+**Five Whys (pp. 85–86):**
+Pairs ask "Why?" five times about a safety event to reach root cause. Fifteen to twenty minutes. This is already an established patient safety tool (used in RCA processes) — the book formalizes it as a facilitated retrospective activity rather than a post-incident investigation. Using it proactively in a retrospective rather than reactively after harm is the behavioral shift your intervention targets.
+
+**Fishbone (pp. 87–89):**
+Root cause mapping using categories (Methods, Materials, Staffing, Systems). Already standard in healthcare QI. The book positions it explicitly within the Generate Insights phase of the retrospective — not as a standalone tool but as part of a structured team process with psychological safety scaffolding in place.
+
+**+/Delta (pp. 114–116):**
+Closing evaluation: what went well (+) vs. what to change (Δ). This is literally the "What We Heard / What We Changed" board's logic — the book names it, structures it, and provides facilitation guidance for it.
+
+**Appreciations (pp. 117–118):**
+Structured peer acknowledgment at close. One person names a specific contribution another person made. This is the behavioral inverse of bullying — it is peer-affirmation formalized. In Piri et al.'s coping taxonomy, seeking support is a constructive strategy; Appreciations institutionalizes peer support as a closing ritual.
+
+**Force Field Analysis (pp. 81–84):**
+Driving forces vs. restraining forces for a proposed change. Maps directly onto your Resistance Mitigation section — the book even notes that teams often discover they have more influence than they realized. Could be used in the leadership workshop (Component 1) as a facilitated exercise for charge nurses to map their own resistance landscape.
+
+---
+
+### CHAPTER 10 ALIGNMENT — "Make It So"
+
+The book's four transitional phases of change:
+
+| Phase | Description | PDSA Alignment |
+|---|---|---|
+| **Loss** | Letting go of old behavior | Plan — acknowledging what needs to change |
+| **Chaos** | Confusion, exploration, norm-breaking | Do — first implementation cycle, messy |
+| **Transforming Idea** | Staff see how the new way works for them | Study — early data review, meaning-making |
+| **Practice and Integration** | Skill builds through repetition | Act — standardize what works |
+
+This is a second independent framework validating your PDSA cycle structure, from an entirely different discipline. The "Chaos" phase in particular explains why Component 3's Safety Champion is critical — the Safety Champion is a "temporary structure" (the book's exact term, p. 146) that bridges the current state and the desired state during the unstable middle phase.
+
+**Rumor Control Bulletin Board (p. 147):** The book describes a team board where anyone posts a rumor and others post verified facts in response. This is structurally identical to your "What We Heard / What We Changed" feedback board. The book provides evidence from software team practice that this mechanism actively reduces fear-based silence — staff stop catastrophizing when they see verified information.
+
+---
+
+### INTEGRATION RECOMMENDATION — HOW TO USE THIS
+
+**Do NOT add this as a new article in the evidence library.** It is not clinical evidence.
+
+**DO use it to operationalize one specific addition:**
+
+**Proposed addition to Component 2 — Monthly Safety Retrospective:**
+
+Formalize the "What We Heard / What We Changed" mechanism as a structured Monthly Safety Retrospective facilitated by the Safety Champion using the Derby & Larsen (2006) five-phase structure. Duration: 45–60 minutes. Activities: Check-In (silence prevention), Mad/Sad/Glad or anonymous sticky note data collection, Five Whys or Fishbone for top reported issue, +/Delta close, and Appreciations.
+
+This converts Component 2 from a passive reporting mechanism (drop box + board) into an active improvement cycle, and closes the loop on the PDSA "Study/Act" phases explicitly.
+
+**Cite alongside Weick & Sutcliffe (2015)** in the QI Model section as a complementary facilitation framework: HRO principles tell you *what* the safety culture should look like; the retrospective methodology tells you *how* to run the recurring team process that builds it.
+
+---
+
+### INTEGRATION POINTS SUMMARY
+
+| Location | Use |
+|---|---|
+| QI Model section (V1) | Second practitioner framework alongside HRO/PDSA; cite Derby & Larsen (2006) |
+| Component 2 description | Monthly Safety Retrospective — five-phase structure, Safety Champion as facilitator |
+| Resistance Mitigation — Senior Staff | Working Agreements activity: staff co-author the norms, preserving autonomy |
+| Resistance Mitigation — Newly Qualified Nurses | Check-In breaks silence structurally; Appreciations builds peer affirmation culture |
+| Component 3 rationale | Safety Champion as "temporary structure" (Ch. 10) during change transition |
+| "What We Heard / What We Changed" board | +/Delta and Rumor Control Bulletin Board as parallel evidence from another field |
+
+---
+
+Ready to integrate all seven sources (Articles A–F + Derby & Larsen) when you confirm sequencing. Recommend confirming V1 first, then V2 — since Derby & Larsen adds content only to V1, that version needs the larger rebuild.

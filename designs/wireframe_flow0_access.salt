@@ -1,0 +1,30 @@
+@startsalt
+title One-Tap Access Flow (<2 seconds)
+{
+  {/ <b>Cognitive Rehearsal App</b> | . | . }
+  {
+    {
+      <b>🎯 Need a quick response?</b>
+      .
+      <size:16>[     TAP TO START     ]</size>
+    } | {
+      Recent scenarios:
+      • Interrupted during report
+      • Dismissed by colleague
+      .
+    }
+  }
+  .
+  {
+    [Settings] | [Profile]
+  }
+}
+
+note right
+  Design Goals:
+  • <2 second access time
+  • Large primary CTA (60px height)
+  • Recent shortcuts for repeated scenarios
+  • No navigation menu (direct access)
+end note
+@endsalt

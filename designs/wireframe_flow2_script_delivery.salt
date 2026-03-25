@@ -1,0 +1,88 @@
+@startsalt
+title Multi-Tone Script Delivery
+{
+  {/ ← Back | <b>Interrupted</b> | . }
+  .
+  ✨ <b>Here's what you can say:</b>
+  .
+  {
+    {
+      <size:16><b>"I'd like to finish my
+      thought—can I continue?"</b></size>
+      .
+      [💬 Practice Saying It]
+    }
+  }
+  .
+  {
+    {
+      <b>More ways to say it</b>
+      [Tap to see alternatives →]
+    }
+  }
+  .
+  {
+    {
+      <b>I'm ready to use it</b>
+      [Continue →]
+    }
+  }
+}
+
+note left
+  Script Framework:
+  • 10-18 words max (research-based)
+  • Acknowledge + Assert pattern
+  • Three tone variants available
+  • Practice button for rehearsal
+  • Quick progression to logging
+end note
+@endsalt
+
+---
+
+@startsalt
+title Alternative Scripts (Expandable View)
+{
+  {/ ← Back | <b>Different Approaches</b> | . }
+  .
+  💪 <b>More Direct:</b>
+  {
+    {
+      <size:14>"Please let me finish
+      before we move on."</size>
+      [Select This]
+    }
+  }
+  .
+  🤝 <b>Softer Approach:</b>
+  {
+    {
+      <size:14>"Can I add one more point
+      before we move on?"</size>
+      [Select This]
+    }
+  }
+  .
+  🎯 <b>Context-Aware:</b>
+  {
+    {
+      <size:14>"I may not have been clear—
+      can I clarify my thought?"</size>
+      [Select This]
+    }
+  }
+  .
+  {
+    [← Back to Main Script]
+  }
+}
+
+note right
+  Tone Variants:
+  • Direct: Peers, confident users
+  • Soft: Early confidence, sensitive
+  • Adaptive: Most situations, hierarchy-aware
+  • Selection replaces primary script
+end note
+@endsalt

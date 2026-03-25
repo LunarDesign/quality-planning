@@ -1,0 +1,45 @@
+@startsalt
+title Emotion-Driven Scenario Selection
+{
+  {/ ← Back | <b>What just happened?</b> | . }
+  .
+  {
+    {
+      <size:14>💬</size> <b>I was dismissed</b>
+    }
+  }
+  .
+  {
+    {
+      <size:14>✋</size> <b>I was interrupted</b>
+    }
+  }
+  .
+  {
+    {
+      <size:14>😔</size> <b>I feel undermined</b>
+    }
+  }
+  .
+  {
+    {
+      <size:14>😤</size> <b>Someone was rude</b>
+    }
+  }
+  .
+  {
+    {
+      <b>Other situation...</b>
+    }
+  }
+}
+
+note right
+  Design Principles:
+  • Recognition over recall
+  • Emotion-first language
+  • Large touch targets (64px)
+  • 4-5 options max (cognitive load)
+  • Icons for quick recognition
+end note
+@endsalt

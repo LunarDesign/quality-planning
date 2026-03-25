@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-03-24T18:37:44.975975",
+  "tests": [
+    {
+      "name": "Library Folder Structure",
+      "status": "PASSED",
+      "details": {
+        "total_files": 78,
+        "pdf_files": 66,
+        "docx_files": 2,
+        "library_path": "C:\\Users\\lunar\\Desktop\\quality_planning\\library"
+      }
+    },
+    {
+      "name": "System Architecture",
+      "status": "PASSED",
+      "details": {
+        "all_components_present": true
+      }
+    },
+    {
+      "name": "Content Analysis",
+      "status": "PASSED",
+      "details": {
+        "topic_distribution": {
+          "workplace_bullying": 14,
+          "patient_safety": 7,
+          "quality_improvement": 8,
+          "nursing_research": 13,
+          "healthcare_technology": 8,
+          "agile_methodology": 5
+        }
+      }
+    },
+    {
+      "name": "QI Requirements Coverage",
+      "status": "PARTIAL",
+      "details": {
+        "requirement_coverage": {
+          "problem_identification": 15,
+          "evidence_based_practice": 6,
+          "qi_methodology": 5,
+          "implementation_planning": 1,
+          "communication_flow": 1,
+          "global_perspective": 0
+        }
+      }
+    },
+    {
+      "name": "File Quality Assessment",
+      "status": "PASSED",
+      "details": {
+        "large_files": 41,
+        "recent_files": 0,
+        "academic_indicators": 10
+      }
+    }
+  ],
+  "summary": {
+    "total_tests": 5,
+    "passed_tests": 4,
+    "success_rate": 80.0,
+    "overall_status": "READY"
+  }
+}

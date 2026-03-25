@@ -1,0 +1,73 @@
+---
+title: Cognitive Rehearsal App - Detailed Interaction Flow
+---
+
+sequenceDiagram
+    participant N as 👩‍⚕️ Nurse
+    participant A as 📱 Mobile App
+    participant S as 🎭 Scenario Engine
+    participant L as 📝 Logging Service
+    participant D as 👩‍⚕️ Leader Dashboard
+    participant C as 💬 Coaching Engine
+
+    Note over N: 🚨 Workplace incident occurs
+
+    N->>A: Opens app via widget (<2s)
+    A->>N: Shows "What just happened?" screen
+
+    N->>A: Selects emotion-based scenario
+    A->>S: Requests script for scenario type
+    S->>A: Returns multi-tone script options
+
+    A->>N: Displays primary script (adaptive tone)
+    Note over N: 💭 Reads: "I'd like to finish my thought—can I continue?"
+
+    alt Wants alternatives
+        N->>A: Taps "More ways to say it"
+        A->>N: Shows direct/soft/adaptive variants
+        N->>A: Selects preferred tone
+    end
+
+    alt Needs practice
+        N->>A: Taps "Practice Saying It"
+        A->>N: Provides 3s rehearsal cue with haptic
+    end
+
+    N->>A: Taps "I'm ready to use it"
+    A->>N: Shows confidence logging screen
+
+    N->>A: Selects confidence level (1-5 emoji scale)
+    A->>L: Logs interaction data locally
+
+    alt Opts to share
+        N->>A: Toggles "Share with leader" ON
+        A->>L: Updates sharing consent
+        L->>D: Syncs anonymized data
+    else Stays private
+        Note over A: Data remains local only
+    end
+
+    A->>N: Shows completion confirmation
+    Note over N: Returns to clinical work
+
+    rect rgb(240, 248, 255)
+        Note over D,C: Weekly Coaching Preparation
+        C->>L: Aggregates week's shared data
+        C->>D: Generates coaching insights
+        D->>C: Leader reviews prep dashboard (<5min)
+    end
+
+    rect rgb(248, 255, 248)
+        Note over N,C: Weekly Team Session
+        C->>D: Provides discussion prompts
+        D->>N: Facilitates team conversation
+        N->>D: Voluntary sharing of experiences
+        D->>C: Logs session outcomes
+    end
+
+    rect rgb(255, 248, 240)
+        Note over S,C: Continuous Improvement
+        C->>S: Updates script effectiveness
+        S->>C: Tracks confidence improvements
+        Note over N,C: 📈 Unit culture enhancement
+    end

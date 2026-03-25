@@ -1,0 +1,7 @@
+I want to use this directory as a project folder for a class assignment called a "Quality Improvment Project". There
+  are 2 documents in this folder that outline the details of the project. I will be gathering research articles and
+  journals to support my argument for this project and build it to completetion. I need an intelligent system that
+  will keep track of this articles, fully analyze and dissect its information, aggregate the information in an
+  organzied system to quickly and easily pull useful evidence and information for the project. This will be an
+  organized repository/database of information. This isn't a heavy build project, it only needs to be practical and
+  efficienct and works exceptionally well to perform the task. This system will remain on my local only.
